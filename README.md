@@ -1,5 +1,5 @@
 # 🛡️ Bybit 2025 Crypto Hack – Technical Analysis
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[Rights and earlier permissions](LICENSE)
 [![PDF Report](https://img.shields.io/badge/PDF-Available-blue)](crytpto%20hacked%20bybit%202025.pdf)
 [![Status](https://img.shields.io/badge/Status-Investigated-red)](#summary)
 [![Author](https://img.shields.io/badge/Author-Mongwoiching%20Marma-blueviolet)](mailto:mongwoiching2080@gmail.com)
@@ -17,7 +17,7 @@
 📥 [Click here to download the full technical report (PDF)](./crytpto%20hacked%20bybit%202025.pdf)
 
 📁 File: `crytpto hacked bybit 2025.pdf`  
-📝 License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+[Rights and previous CC BY 4.0 and CC0 notices](LICENSE)
 
 ## 📚 Summary
 
@@ -37,6 +37,6 @@ Published under: *HyperGrid Defenders Lab*
 
 ## 📢 License & Attribution
 
-This research is shared under the [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) 
+Earlier releases retain all applicable Creative Commons permissions. See [LICENSE](LICENSE) for new material.
 Please cite “HyperGrid Defenders Lab | Mongwoiching Marma” if reused.
 
